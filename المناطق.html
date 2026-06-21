@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل مسقط السياحي</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f7f9f9;
+            color: #333;
+            margin: 0 auto; 
+            padding: 20px;
+            max-width: 800px;
+            /* إضافة خاصية التمرير السلس للمظهر الجمالي عند الانتقال */
+            scroll-behavior: smooth; 
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            background-color: #f7f9f9;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #006666;
+            font-weight: bold;
+            padding: 8px 18px;
+            border: 1px solid #006666;
+            border-radius: 20px;
+        }
+
+        nav a:hover {
+            background-color: #006666;
+            color: white;
+        }
+
+        h1 {
+            color: #004040;
+            border-bottom: 2px solid #006666;
+            padding-bottom: 5px;
+            /* وضع مسافة كبيرة جداً أعلى كل منطقة لفصلها عن السابقة */
+            margin-top: 120px; 
+            /* تمنع اختفاء العنوان تحت أزرار التنقل الثابتة عند الضغط على الرابط */
+            scroll-margin-top: 100px; 
+        }
+
+        p {
+            line-height: 1.8;
+            text-align: justify;
+            /* إضافة مسافة أسفل الفقرة لتباعد إضافي */
+            margin-bottom: 40px; 
+        }
+    </style>
+</head>
+<body>
+
+    <!-- أزرار التنقل مرتبطة مباشرة بمعرفات (id) العناوين بالأسفل -->
+    <nav>
+        <a href="#Q">الانتقال إلى القرم</a>
+        <a href="#S">الانتقال إلى السيب</a>
+        <a href="#R">الانتقال إلى روي</a>
+    </nav>
+
+    <!-- تم ربط الـ id هنا لتلتقطها الأزرار فوراً -->
+    <h1 id="Q">القرم (Qurum)</h1>
+    <p>القرم هي ضاحية راقية في مسقط بسلطنة عمان. جاذبيتها الرئيسية هي حديقة القرم الطبيعية. تضم المنطقة مشاريع تجارية ضخمة مثل مشروع موريا بقيمة 600 مليون دولار وتطوير الخوير التجزئي بقيمة 129 مليون دولار.</p>
+
+    <h1 id="S">السيب (Seeb)</h1>
+    <p>السيب أو السيّب هي مدينة ساحلية لصيد الأسماك، تقع على بعد عدة كيلومترات شمال غرب مسقط. وتشمل معالمها البارزة حديقة النسيم، مصنع أمواج للعطور، الإسطبلات السلطانية، قصر بيت البركة، ومطار السيب الدولي.</p>
+
+    <h1 id="R">روي (Ruwi)</h1>
+    <p>روي هي المركز التجاري ومنطقة الأعمال الرئيسية في مسقط، سلطنة عمان. تقع على بعد حوالي 5 كم من المناطق السكنية الرئيسية، وتعتبر روي من أقدم أجزاء مسقط واشتهرت بشوارعها الضيقة ومبانيها القديمة.</p>
+
+</body>
+</html>
